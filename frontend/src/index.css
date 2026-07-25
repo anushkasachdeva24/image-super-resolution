@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-signal: #0d9488;
+  --color-signal-dark: #0b7a70;
+  --color-signal-light: #ccfbf1;
+  --color-ink: #12181b;
+  --color-slate: #5b6670;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background-color: #fafaf9;
+  /* Subtle engineering grid-paper backdrop, in keeping with a measurement/lab-instrument feel */
+  background-image:
+    linear-gradient(to right, rgba(18, 24, 27, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 24, 27, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
